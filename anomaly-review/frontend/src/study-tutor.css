@@ -1,0 +1,42 @@
+.study-learning-layout { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 20px; align-items: start; }
+.study-learning-main { min-width: 0; }
+.study-profile-picker { margin: 20px 0 0; padding: 18px 20px; border: 1px solid #d6e1dc; border-radius: 12px; background: #fff; }
+.study-profile-picker header { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; color: #304e41; font-size: 13px; }
+.study-profile-picker header span { font-size: 11px; color: #5e7167; }
+.study-profile-options { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 14px; }
+.study-profile-options button { display: grid; gap: 7px; text-align: left; border: 1px solid #d4dfd8; border-radius: 9px; background: #f8faf7; padding: 13px; color: #294737; cursor: pointer; font: inherit; font-size: 12px; }
+.study-profile-options button[aria-pressed="true"] { border-color: #367257; background: #eaf3e5; box-shadow: inset 3px 0 #367257; }
+.study-profile-options small { font-size: 10px; color: #5e7167; }
+.study-profile-picker p { font-size: 12px; line-height: 1.6; color: #536c5f; margin-bottom: 0; }
+.study-profile-picker p span { display: block; margin-top: 5px; }
+.study-profile-options button:focus-visible { outline: 3px solid #9b622b; outline-offset: 3px; }
+.study-tutor .tutor-preference-summary { padding: 8px 10px; border-left: 3px solid #8aa0c0; background: #f0f3f8; font-size: 11px; }
+@media (max-width: 620px) { .study-profile-options { grid-template-columns: 1fr; } }
+.study-tutor { position: sticky; top: 16px; margin-top: 22px; border: 1px solid #c9d7e5; border-radius: 16px; background: #fcfdff; padding: 20px; max-height: calc(100vh - 32px); overflow-y: auto; scroll-margin-top: 20px; color: #263c52; }
+.study-tutor h2 { font-size: 22px; margin: 7px 0 10px; }
+.study-tutor header p { font-size: 12px; line-height: 1.6; color: #52667e; }
+.tutor-demo-badge { display: inline-block; padding: 5px 9px; border-radius: 6px; background: #e9edf8; color: #3b4b7a; font-size: 10px; }
+.tutor-memory { background: #eef3f8; border: 1px solid #dae4ef; border-radius: 10px; padding: 12px; font-size: 12px; line-height: 1.6; }
+.tutor-memory > div { display: grid; gap: 4px; }
+.tutor-memory > div span { font-size: 11px; color: #4d6179; }
+.tutor-memory ul { padding: 0; list-style: none; }
+.tutor-memory li { padding: 8px 0; display: grid; gap: 3px; border-top: 1px solid #d7e1eb; }
+.tutor-memory li span { font-size: 11px; }
+.tutor-memory summary { cursor: pointer; font-weight: 600; }
+.tutor-memory label { display: grid; gap: 5px; margin: 10px 0; }
+.tutor-memory input, .tutor-memory select { min-width: 0; width: 100%; padding: 7px; border: 1px solid #b2c1d0; border-radius: 5px; background: #fff; font: inherit; color: inherit; }
+.tutor-conversation { max-height: 400px; overflow-y: auto; margin: 16px 0; overscroll-behavior: contain; }
+.tutor-welcome { font-size: 13px; line-height: 1.7; }
+.tutor-message { border-radius: 10px; background: #f0f3f8; padding: 12px; margin: 12px 0; }
+.tutor-message--student { background: #e6efe9; margin-left: 20px; }
+.tutor-message small { font-size: 10px; color: #4e6677; }
+.tutor-message p { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12px; line-height: 1.7; margin: 6px 0; }
+.tutor-prompts { display: flex; flex-wrap: wrap; gap: 7px; margin: 12px 0; }
+.tutor-prompts button { background: #fff; color: #365577; font-size: 11px; border: 1px solid #bdcdde; padding: 7px 9px; border-radius: 16px; cursor: pointer; }
+.study-tutor form { display: grid; gap: 8px; }
+.study-tutor form label { font-size: 12px; font-weight: 600; }
+.study-tutor textarea { width: 100%; resize: vertical; min-height: 66px; border: 1px solid #b4c4d5; padding: 10px; border-radius: 8px; font: inherit; font-size: 12px; color: inherit; background: #fff; }
+.tutor-footnote { display: block; margin-top: 12px; font-size: 10px; line-height: 1.6; color: #5a6d80; }
+.study-tutor :is(button,input,select,textarea,summary):focus-visible { outline: 3px solid #4e78ad; outline-offset: 3px; }
+@media (min-width: 1101px) { .study-learning-main .roadmap-overview { grid-template-columns: 1fr 1fr; } .study-learning-main .roadmap-upcoming { grid-column: 1 / -1; } .study-learning-main .roadmap-phases { grid-template-columns: repeat(3,1fr); } .study-learning-main .roadmap-layout { grid-template-columns: 1fr; } .study-learning-main .study-session { grid-template-columns: 1fr; } }
+@media (max-width: 1100px) { .study-learning-layout { grid-template-columns: 1fr; } .study-tutor { position: static; max-height: none; margin-top: 0; } }

@@ -1,4 +1,4 @@
-import { fireEvent, render, screen } from "@testing-library/react";
+import { fireEvent, render, screen, within } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { assignmentDemo, studentStudyDemo } from "./assignment-demo";
 import { collectQuestions } from "./assignment-insights";
@@ -19,13 +19,15 @@ describe("synthetic student study", () => {
     render(<StudentStudy dataset={assignmentDemo()} />);
     expect(screen.getAllByText(/DataFrame filter return an empty table/).length).toBeGreaterThan(0);
     expect(screen.queryAllByText(/index out of bounds/)).toHaveLength(0);
-    fireEvent.click(screen.getByLabelText("age >= 18"));
+    fireEvent.click(screen.getByRole("button", { name: "Start practice" }));
+    fireEvent.click(screen.getByLabelText("A, D"));
     fireEvent.click(screen.getByRole("button", { name: "Check answer" }));
     expect(screen.getByRole("status")).toHaveTextContent("Correct");
     fireEvent.change(screen.getByLabelText("Example student"), { target: { value: "STU-103" } });
     expect(screen.getAllByText(/index out of bounds/).length).toBeGreaterThan(0);
     expect(screen.queryAllByText(/DataFrame filter return an empty table/)).toHaveLength(0);
     expect(screen.queryByRole("status")).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: "Start practice" }));
     expect(screen.getByRole("button", { name: "Check answer" })).toBeDisabled();
   });
 
@@ -34,6 +36,17 @@ describe("synthetic student study", () => {
     dataset.dataset.synthetic = false;
     render(<App dataset={dataset} />);
     expect(screen.queryByRole("navigation", { name: "Dashboard views" })?.textContent).not.toContain("Student study demo");
+  });
+
+  it("hides instructor upload tools only while the student study view is open", () => {
+    render(<App dataset={studentStudyDemo()} />);
+    expect(screen.getByRole("region", { name: "Upload recent PR100 data" })).toBeInTheDocument();
+    const navigation = within(screen.getByRole("navigation", { name: "Dashboard views" }));
+    fireEvent.click(navigation.getByRole("button", { name: "Student study demo" }));
+    expect(screen.queryByRole("region", { name: "Upload recent PR100 data" })).not.toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Start practice" })).toBeInTheDocument();
+    fireEvent.click(navigation.getByRole("button", { name: "Session review" }));
+    expect(screen.getByRole("region", { name: "Upload recent PR100 data" })).toBeInTheDocument();
   });
 
   it("keeps question-linked edits, checks, errors, and tutor replies together without implying completion", () => {
