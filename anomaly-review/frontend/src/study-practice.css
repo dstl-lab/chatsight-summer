@@ -1,0 +1,64 @@
+.study-session {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: 36px;
+  margin: 0 0 38px;
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+.study-recap h2 { margin: 10px 0; font-size: 22px; line-height: 1.3; letter-spacing: -.35px; }
+.study-recap > p { font-size: 14px; line-height: 1.65; color: var(--muted); }
+.study-recap .study-assignment { font-size: 12px; color: var(--accent); margin: 0 0 20px; }
+.study-recap-checks { display: flex; gap: 24px; flex-wrap: wrap; margin: 20px 0 12px; }
+.study-recap-checks span { display: grid; gap: 5px; font-size: 12px; color: var(--muted); }
+.study-recap-checks strong { font-size: 24px; font-weight: 650; color: var(--ink); }
+.study-session .study-session-note { color: var(--muted); font-size: 12px; line-height: 1.6; margin: 14px 0; }
+.study-recommendation { padding: 18px; background: var(--accent-soft); border-radius: 8px; margin: 24px 0 16px; }
+.study-recommendation > span { font-size: 12px; color: var(--accent); font-weight: 600; }
+.study-recommendation h3 { margin: 7px 0; font-size: 18px; color: var(--ink); }
+.study-recommendation p { font-size: 13px; line-height: 1.6; color: var(--muted); margin: 8px 0 12px; }
+.study-recommendation a { display: inline-flex; align-items: center; gap: 5px; color: var(--accent); font-size: 12px; text-underline-offset: 3px; }
+.study-session .study-guided-practice { min-width: 0; padding-left: 32px; }
+.study-session .study-section-title { align-items: flex-start; }
+.study-session .study-section-title svg { flex-shrink: 0; margin-top: 3px; }
+.study-session .study-section-title h2 { font-size: 18px; line-height: 1.4; }
+.study-session .study-submit { display: inline-flex; gap: 8px; align-items: center; justify-content: center; min-height: 42px; background: var(--accent); }
+.study-session .study-submit:hover:not(:disabled) { background: #125b57; }
+.study-practice-actions { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.study-secondary { border: 1px solid var(--line-strong); background: var(--surface); color: var(--accent); border-radius: 5px; padding: 10px 14px; min-height: 42px; margin-top: 15px; cursor: pointer; font-weight: 600; }
+.study-secondary:disabled { opacity: .6; cursor: default; }
+.study-quiet { display: block; border: 0; background: transparent; color: var(--muted); margin: 16px 0 0; padding: 7px 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.study-session .study-hint { font-size: 13px; padding: 12px 14px; border-left: 3px solid var(--accent); background: var(--surface-soft); line-height: 1.6; }
+.study-session .study-step-label { color: var(--accent); margin: 12px 0 0; font-size: 12px; }
+.study-session fieldset { margin-top: 20px; }
+.study-session fieldset:disabled .study-choice { cursor: default; }
+.study-session fieldset:disabled input { opacity: .7; }
+.study-session .study-choice { overflow-wrap: anywhere; line-height: 1.5; align-items: flex-start; }
+.study-session .study-choice input { flex-shrink: 0; margin-top: 4px; }
+.study-session .study-feedback--retry { background: var(--amber-soft); color: var(--amber); }
+.study-results { list-style: none; padding: 0; margin: 20px 0; }
+.study-results li { padding: 12px 0; border-bottom: 1px solid var(--line); display: grid; gap: 5px; }
+.study-results strong { font-size: 14px; color: var(--ink); }
+.study-results span { font-size: 12px; color: var(--muted); line-height: 1.6; }
+.study-recent-results { margin-top: 24px; padding-top: 14px; border-top: 1px solid var(--line); }
+.study-recent-results summary { font-size: 12px; color: var(--accent); cursor: pointer; padding: 5px 0; }
+.study-recent-results ul { list-style: none; padding: 0; }
+.study-recent-results li { display: grid; gap: 5px; margin: 12px 0; font-size: 12px; line-height: 1.5; }
+.study-recent-results span { color: var(--muted); }
+.study-session .study-memory-note { margin: 22px 0 0; }
+.study-page > .study-grid .study-activity { margin: 0; padding: 0; border: 0; }
+.study-page button:focus-visible, .study-page select:focus-visible, .study-page a:focus-visible,
+.study-page summary:focus-visible, .study-page input:focus-visible, .study-session h2:focus-visible {
+  outline: 2px solid var(--accent); outline-offset: 4px;
+}
+.study-page h2[id] { scroll-margin-top: 24px; }
+@media (max-width: 760px) {
+  .study-session { grid-template-columns: minmax(0, 1fr); padding: 20px; gap: 24px; }
+  .study-session .study-guided-practice { padding: 24px 0 0; }
+  .study-recap h2 { font-size: 21px; }
+  .study-recap-checks { gap: 18px; }
+  .study-session .study-select select { min-width: 0; width: 100%; }
+}

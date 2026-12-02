@@ -87,7 +87,7 @@ export function App({ dataset: initialDataset }: { dataset?: DemoDataset }) {
       <label className="file-control">Import reviews<input aria-label="Import reviews" type="file" accept=".json" disabled={!dataset || loading || uploadBusy} onChange={event => { void importReviews(event.target.files?.[0]); event.target.value = ""; }} /></label>
     </div></details>
     </header>
-    <UploadPanel onDataset={choose} onBusy={setUploadBusy} disabled={loading} autoRestore={!initialDataset && !dataset} />
+    {!(view === "student" && studentDemo) && <UploadPanel onDataset={choose} onBusy={setUploadBusy} disabled={loading} autoRestore={!initialDataset && !dataset} />}
     {error && <p role="alert" className="import-error">{error}</p>}
     {loading && <p role="status" className="dataset-notice">Reading local bundle. No network request.</p>}
     {dataset && <div className="dataset-notice" role="note"><Info size={16} aria-hidden="true" /><details><summary><strong>{dataset.contract_version === 1 ? "Demonstration only." : dataset.dataset.label}</strong> · {dataset.dataset.synthetic ? "Synthetic examples" : "Model findings need your review"}</summary><p>{dataset.dataset.notice} {dataset.contract_version === 1 ? "Illustrative priorities. No anomaly ranking is implemented." : "Model interpretations are not verified tutor errors. Viewing makes no model calls."}</p></details></div>}

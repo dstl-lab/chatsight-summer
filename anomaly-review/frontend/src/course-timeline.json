@@ -1,0 +1,711 @@
+{
+  "repository": "dstl-lab/CourseGraph_Pilot",
+  "revision": "53bff544d518c6c2838e0d7683db87dd97028c4d",
+  "sourcePath": "backend/graphs/courses_master_graph.json",
+  "lectures": [
+    {
+      "number": 1,
+      "sourceId": "node_1",
+      "topics": [
+        {
+          "id": "node_2",
+          "label": "Data Science",
+          "description": "Data science is the practice of drawing useful conclusions from data using computation, involving exploration, inference, and prediction."
+        },
+        {
+          "id": "node_3",
+          "label": "Python",
+          "description": "Python is a popular, versatile programming language used in this course for data manipulation, visualization, and statistical analysis."
+        },
+        {
+          "id": "node_4",
+          "label": "Jupyter Notebooks",
+          "description": "The interactive environment used to write code and display visualizations, which includes built-in keyboard shortcuts to save time."
+        },
+        {
+          "id": "node_5",
+          "label": "Expressions",
+          "description": "An expression is a combination of values, operators, and functions that Python evaluates to produce a single value."
+        },
+        {
+          "id": "node_43",
+          "label": "Academic Integrity",
+          "description": null
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "sourceId": "node_66",
+      "topics": [
+        {
+          "id": "node_67",
+          "label": "Variable",
+          "description": "A variable is a place to store a value so that it can be referred to later in our code."
+        },
+        {
+          "id": "node_75",
+          "label": "Jupyter memory model",
+          "description": "The way a notebook retains all defined variables across different cells until the session is reset or timed out."
+        },
+        {
+          "id": "node_46",
+          "label": "AI tutor",
+          "description": "An integrated tool that uses ChatGPT to provide hints or direct answers to help students learn programming within their notebooks."
+        },
+        {
+          "id": "node_76",
+          "label": "Calling functions",
+          "description": "The act of asking a function to execute its predefined instructions on specific inputs to produce an output."
+        },
+        {
+          "id": "node_87",
+          "label": "Import statements",
+          "description": "Statements used to gain additional functionality by bringing modules into the current environment."
+        },
+        {
+          "id": "node_94",
+          "label": "Data types",
+          "description": "Every value in Python has a type, such as int, float, or str, which determines its properties and how it can be used in expressions."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "sourceId": "node_164",
+      "topics": [
+        {
+          "id": "node_105",
+          "label": "Strings",
+          "description": "Strings are sequences of characters that can be iterated over or searched using built-in methods like .count() to find specific characters."
+        },
+        {
+          "id": "node_134",
+          "label": "Mean",
+          "description": "The arithmetic average and balance point of a distribution, which is pulled toward the tail in skewed data."
+        },
+        {
+          "id": "node_136",
+          "label": "Median",
+          "description": "The value that splits a distribution into two equal halves of area, serving as a robust measure of central tendency that is less sensitive to outliers."
+        },
+        {
+          "id": "node_141",
+          "label": "Lists",
+          "description": "A Python data type that acts as a sequence, allowing a for-loop to iterate through its individual elements."
+        },
+        {
+          "id": "node_29",
+          "label": "numpy",
+          "description": "A Python library used for numerical computing that provides the array data structure and is typically imported as np."
+        },
+        {
+          "id": "node_150",
+          "label": "Ranges",
+          "description": "The range is a simple measure of spread calculated as the difference between the maximum and minimum values in a dataset."
+        },
+        {
+          "id": "node_163",
+          "label": "Research pre-test",
+          "description": "A two-part assessment consisting of a survey and a knowledge test used to measure student learning for research purposes."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "sourceId": "node_170",
+      "topics": [
+        {
+          "id": "node_150",
+          "label": "Ranges",
+          "description": "The range is a simple measure of spread calculated as the difference between the maximum and minimum values in a dataset."
+        },
+        {
+          "id": "node_178",
+          "label": "DataFrames",
+          "description": "The name for tables in babypandas and pandas, which are composed of rows and columns where each column can be treated as an array."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "sourceId": "node_213",
+      "topics": [
+        {
+          "id": "node_214",
+          "label": "Querying",
+          "description": "The process of filtering a DataFrame to select specific rows, which can be used to focus a visualization on a particular subset of data."
+        },
+        {
+          "id": "node_215",
+          "label": "Grouping",
+          "description": "Grouping uses the .groupby method to collect rows with identical values in a column and combine them using an aggregation method like .sum() or .mean()."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "sourceId": "node_268",
+      "topics": [
+        {
+          "id": "node_269",
+          "label": "Data Visualization",
+          "description": "The process of using visual representations like scatter plots and bar charts to help humans identify patterns and communicate data trends more effectively."
+        },
+        {
+          "id": "node_215",
+          "label": "Grouping",
+          "description": "Grouping uses the .groupby method to collect rows with identical values in a column and combine them using an aggregation method like .sum() or .mean()."
+        },
+        {
+          "id": "node_270",
+          "label": "Pandas Tutor",
+          "description": "A tool pre-installed on DataHub that visualizes the data transformations occurring in the last line of a Jupyter cell."
+        },
+        {
+          "id": "node_273",
+          "label": "Keyboard shortcuts",
+          "description": "Built-in Jupyter commands, such as SHIFT+ENTER to run a cell or DD to delete one, designed to improve workflow efficiency."
+        },
+        {
+          "id": "node_277",
+          "label": "Individual",
+          "description": "A person, place, or thing for which data is recorded, represented as a row in a DataFrame."
+        },
+        {
+          "id": "node_67",
+          "label": "Variable",
+          "description": "A variable is a place to store a value so that it can be referred to later in our code."
+        },
+        {
+          "id": "node_285",
+          "label": "Scatter plot",
+          "description": "A visualization type used to show the relationship between two numerical variables, such as weight versus height."
+        },
+        {
+          "id": "node_286",
+          "label": "Line plot",
+          "description": "A visualization type used to plot a numerical variable against a sequential numerical variable, such as time."
+        },
+        {
+          "id": "node_287",
+          "label": "Bar chart",
+          "description": "Bar charts visualize the relationship between a categorical variable and a numerical variable, where the length of each bar represents a specific value."
+        },
+        {
+          "id": "node_140",
+          "label": "Histogram",
+          "description": "A visualization for numerical variables that is mentioned as a topic for a future lecture."
+        },
+        {
+          "id": "node_304",
+          "label": "Overlaying plots",
+          "description": "The process of displaying multiple data series on a single set of axes, achieved by selecting multiple columns and omitting the y argument in .plot()."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "sourceId": "node_322",
+      "topics": [
+        {
+          "id": "node_287",
+          "label": "Bar chart",
+          "description": "Bar charts visualize the relationship between a categorical variable and a numerical variable, where the length of each bar represents a specific value."
+        },
+        {
+          "id": "node_304",
+          "label": "Overlaying plots",
+          "description": "The process of displaying multiple data series on a single set of axes, achieved by selecting multiple columns and omitting the y argument in .plot()."
+        },
+        {
+          "id": "node_139",
+          "label": "Distribution",
+          "description": "The distribution of a variable consists of all values that occur in the data along with their frequencies, helping to show how often certain values appear."
+        },
+        {
+          "id": "node_323",
+          "label": "Density histograms",
+          "description": "Density histograms visualize the distribution of numerical variables using bins, where the total area of all bars equals one and individual bar areas represent proportions."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "sourceId": "node_367",
+      "topics": [
+        {
+          "id": "node_368",
+          "label": "Functions",
+          "description": "Functions are reusable 'recipes' that divide code into small subparts to prevent repetition by taking inputs and producing outputs."
+        },
+        {
+          "id": "node_378",
+          "label": ".apply()",
+          "description": "The .apply() method is used to execute a specified function on every individual element within a Series."
+        },
+        {
+          "id": "node_383",
+          "label": "Student names roster",
+          "description": "A dataset containing student names and lecture sections used to practice applying functions and performing DataFrame manipulations."
+        },
+        {
+          "id": "node_369",
+          "label": "Defining functions",
+          "description": "Defining functions involves using a specific Python pattern to create custom logic that can be executed multiple times with different inputs."
+        },
+        {
+          "id": "node_387",
+          "label": "Print vs Return",
+          "description": "The lecture distinguishes between these two, noting that 'return' is required to save a function's output to a variable, while 'print' only displays the value."
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "sourceId": "node_404",
+      "topics": [
+        {
+          "id": "node_405",
+          "label": "Grouping on multiple columns",
+          "description": "A technique where a list of column names is passed to .groupby to create subgroups based on multiple criteria."
+        },
+        {
+          "id": "node_406",
+          "label": "Merging",
+          "description": "The process of combining two DataFrames by matching values in specified columns, resulting in a single DataFrame with combined information."
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "sourceId": "node_443",
+      "topics": [
+        {
+          "id": "node_216",
+          "label": "Booleans",
+          "description": "A data type in Python representing one of two possible values, True or False, often used for logic and comparisons."
+        },
+        {
+          "id": "node_454",
+          "label": "Conditional statements",
+          "description": "Programming structures, such as if-statements, that allow code to run only if a specific condition is met."
+        },
+        {
+          "id": "node_464",
+          "label": "Iteration",
+          "description": "The mathematical process typically used to find the area under a curve, mentioned as the basis for calculating proportions in a normal distribution."
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "sourceId": "node_498",
+      "topics": []
+    },
+    {
+      "number": 12,
+      "sourceId": "node_499",
+      "topics": [
+        {
+          "id": "node_8",
+          "label": "Simulation",
+          "description": "Simulations are used to estimate or approximate probabilities through computation by repeating a random experiment many times and calculating the proportion of successful outcomes."
+        },
+        {
+          "id": "node_437",
+          "label": "for-loops",
+          "description": "for-loops are used to repeat the execution of code for every element in a sequence, such as a list, array, or string."
+        },
+        {
+          "id": "node_464",
+          "label": "Iteration",
+          "description": "The mathematical process typically used to find the area under a curve, mentioned as the basis for calculating proportions in a normal distribution."
+        },
+        {
+          "id": "node_518",
+          "label": "Monty Hall Problem",
+          "description": null
+        },
+        {
+          "id": "node_524",
+          "label": "Simulation recipe",
+          "description": "A three-step procedure for estimating probabilities by defining a single experiment, repeating it many times with a loop, and calculating the proportion of successful outcomes."
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "sourceId": "node_531",
+      "topics": [
+        {
+          "id": "node_532",
+          "label": "Probability distribution",
+          "description": "The theoretical distribution of a sample statistic, which the bootstrap distribution attempts to approximate."
+        },
+        {
+          "id": "node_533",
+          "label": "Empirical distribution",
+          "description": "The distribution of test statistics generated through repeated shuffling, used to visualize where the observed statistic falls relative to the null hypothesis."
+        },
+        {
+          "id": "node_15",
+          "label": "Population",
+          "description": "A population is the complete set of individuals or items that a data scientist seeks to understand through statistical inference."
+        },
+        {
+          "id": "node_372",
+          "label": "Parameters",
+          "description": "Parameters are the variable names defined in a function's signature that represent the inputs the function expects to receive."
+        },
+        {
+          "id": "node_536",
+          "label": "Statistical inference",
+          "description": "The practice of using sample data to draw conclusions about a population, such as through hypothesis testing or confidence intervals."
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "sourceId": "node_552",
+      "topics": [
+        {
+          "id": "node_536",
+          "label": "Statistical inference",
+          "description": "The practice of using sample data to draw conclusions about a population, such as through hypothesis testing or confidence intervals."
+        },
+        {
+          "id": "node_550",
+          "label": "Bootstrapping",
+          "description": "A resampling method that involves sampling with replacement from an original sample to approximate the distribution of a statistic without needing more population data."
+        },
+        {
+          "id": "node_553",
+          "label": "Percentiles",
+          "description": "A measure indicating the value below which a given percentage of observations in a dataset falls, used to find the endpoints of confidence intervals."
+        },
+        {
+          "id": "node_554",
+          "label": "Confidence intervals",
+          "description": "A range of values calculated from a bootstrapped distribution that captures a specific percentage of the estimates to quantify uncertainty about a population parameter."
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "sourceId": "node_596",
+      "topics": [
+        {
+          "id": "node_554",
+          "label": "Confidence intervals",
+          "description": "A range of values calculated from a bootstrapped distribution that captures a specific percentage of the estimates to quantify uncertainty about a population parameter."
+        },
+        {
+          "id": "node_550",
+          "label": "Bootstrapping",
+          "description": "A resampling method that involves sampling with replacement from an original sample to approximate the distribution of a statistic without needing more population data."
+        },
+        {
+          "id": "node_597",
+          "label": "Center and Spread",
+          "description": "Statistical measures, such as mean and standard deviation, used to describe the middle and the variability of a numerical dataset."
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "sourceId": "node_629",
+      "topics": [
+        {
+          "id": "node_630",
+          "label": "Chebyshev's inequality",
+          "description": "A mathematical rule stating that for any numerical distribution, the proportion of values within z standard deviations of the mean is at least 1 - 1/z^2."
+        },
+        {
+          "id": "node_631",
+          "label": "Standardization",
+          "description": "The process of converting numerical variables into standard units, which results in a dataset with a mean of 0 and a standard deviation of 1."
+        },
+        {
+          "id": "node_537",
+          "label": "Uniform distribution",
+          "description": "A bell-shaped probability distribution that the sample mean follows according to the Central Limit Theorem, even if the population itself is not normally distributed."
+        },
+        {
+          "id": "node_598",
+          "label": "Standard Deviation",
+          "description": "The square root of the variance, representing the typical distance of data values from their average in the original units of the data."
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "sourceId": "node_669",
+      "topics": [
+        {
+          "id": "node_637",
+          "label": "Standard units",
+          "description": "A way of rescaling data by subtracting the mean and dividing by the standard deviation to ensure the interpretation of correlation is independent of the original units."
+        },
+        {
+          "id": "node_650",
+          "label": "Central Limit Theorem",
+          "description": "The Central Limit Theorem states that the distribution of the sample mean is approximately normal for large samples, allowing for the construction of confidence intervals without knowing the population distribution."
+        },
+        {
+          "id": "node_554",
+          "label": "Confidence intervals",
+          "description": "A range of values calculated from a bootstrapped distribution that captures a specific percentage of the estimates to quantify uncertainty about a population parameter."
+        },
+        {
+          "id": "node_683",
+          "label": "Parameter estimation",
+          "description": null
+        },
+        {
+          "id": "node_684",
+          "label": "Hypothesis testing",
+          "description": "A statistical framework used to decide between two views of how data was generated by simulating the null hypothesis and comparing observed results to an empirical distribution."
+        },
+        {
+          "id": "node_540",
+          "label": "Population distribution",
+          "description": "The true distribution of a variable across an entire population, which is often unknown and must be simulated or estimated during hypothesis testing."
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "sourceId": "node_691",
+      "topics": [
+        {
+          "id": "node_650",
+          "label": "Central Limit Theorem",
+          "description": "The Central Limit Theorem states that the distribution of the sample mean is approximately normal for large samples, allowing for the construction of confidence intervals without knowing the population distribution."
+        },
+        {
+          "id": "node_694",
+          "label": "Choosing sample sizes",
+          "description": null
+        },
+        {
+          "id": "node_536",
+          "label": "Statistical inference",
+          "description": "The practice of using sample data to draw conclusions about a population, such as through hypothesis testing or confidence intervals."
+        },
+        {
+          "id": "node_706",
+          "label": "Model",
+          "description": null
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "sourceId": "node_721",
+      "topics": [
+        {
+          "id": "node_684",
+          "label": "Hypothesis testing",
+          "description": "A statistical framework used to decide between two views of how data was generated by simulating the null hypothesis and comparing observed results to an empirical distribution."
+        },
+        {
+          "id": "node_709",
+          "label": "Swain vs. Alabama",
+          "description": "A 1965 Supreme Court case where Robert Swain appealed his conviction, arguing that Black people were systematically excluded from jury panels in Talladega County."
+        },
+        {
+          "id": "node_726",
+          "label": "Fair coin",
+          "description": "A scenario used to demonstrate hypothesis testing by evaluating whether a specific number of heads in 400 flips is consistent with a fair coin model."
+        },
+        {
+          "id": "node_752",
+          "label": "Decision criteria",
+          "description": "The logic used to decide whether to reject or fail to reject the null hypothesis based on the rarity of the observed statistic."
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "sourceId": "node_757",
+      "topics": [
+        {
+          "id": "node_684",
+          "label": "Hypothesis testing",
+          "description": "A statistical framework used to decide between two views of how data was generated by simulating the null hypothesis and comparing observed results to an empirical distribution."
+        },
+        {
+          "id": "node_762",
+          "label": "Total Variation Distance",
+          "description": "A test statistic that measures the distance between two categorical distributions by summing the absolute differences of their proportions and dividing by two."
+        },
+        {
+          "id": "node_783",
+          "label": "Hypothesis testing recipe",
+          "description": "A five-step systematic procedure for conducting a hypothesis test, starting with stating hypotheses and ending with calculating a p-value."
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "sourceId": "node_790",
+      "topics": [
+        {
+          "id": "node_762",
+          "label": "Total Variation Distance",
+          "description": "A test statistic that measures the distance between two categorical distributions by summing the absolute differences of their proportions and dividing by two."
+        },
+        {
+          "id": "node_684",
+          "label": "Hypothesis testing",
+          "description": "A statistical framework used to decide between two views of how data was generated by simulating the null hypothesis and comparing observed results to an empirical distribution."
+        },
+        {
+          "id": "node_791",
+          "label": "Permutation Testing",
+          "description": "A statistical technique mentioned as a potential strategy for assessing how different a regression line's predictions would be with a different sample."
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "sourceId": null,
+      "topics": []
+    },
+    {
+      "number": 23,
+      "sourceId": "node_824",
+      "topics": [
+        {
+          "id": "node_536",
+          "label": "Statistical inference",
+          "description": "The practice of using sample data to draw conclusions about a population, such as through hypothesis testing or confidence intervals."
+        },
+        {
+          "id": "node_825",
+          "label": "Prediction",
+          "description": "The use of historical data to forecast future outcomes, often serving as an introduction to machine learning."
+        },
+        {
+          "id": "node_826",
+          "label": "Association",
+          "description": "Any observed relationship or link between two variables in a scatter plot, which can be either linear or non-linear."
+        },
+        {
+          "id": "node_823",
+          "label": "Correlation",
+          "description": "A concept to be addressed in future lectures alongside linear regression as part of the data science toolkit for prediction."
+        },
+        {
+          "id": "node_827",
+          "label": "Regression",
+          "description": "Regression is the process of using one variable to predict another, typically by identifying a linear relationship between them."
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "sourceId": "node_872",
+      "topics": [
+        {
+          "id": "node_827",
+          "label": "Regression",
+          "description": "Regression is the process of using one variable to predict another, typically by identifying a linear relationship between them."
+        },
+        {
+          "id": "node_873",
+          "label": "Least Squares",
+          "description": "The method of least squares is the technique of finding the slope and intercept that result in the lowest possible root mean squared error for a dataset."
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "sourceId": "node_905",
+      "topics": [
+        {
+          "id": "node_879",
+          "label": "Residuals",
+          "description": "Residuals are the errors in prediction specifically when using the regression line, defined as the actual y-value minus the predicted y-value for each data point."
+        },
+        {
+          "id": "node_882",
+          "label": "Inference for regression",
+          "description": "This process involves using a sample to fit a regression line and then employing bootstrapping to estimate the variability of predictions for new inputs."
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "sourceId": null,
+      "topics": []
+    },
+    {
+      "number": 27,
+      "sourceId": "node_919",
+      "topics": [
+        {
+          "id": "node_2",
+          "label": "Data Science",
+          "description": "Data science is the practice of drawing useful conclusions from data using computation, involving exploration, inference, and prediction."
+        },
+        {
+          "id": "node_4",
+          "label": "Jupyter Notebooks",
+          "description": "The interactive environment used to write code and display visualizations, which includes built-in keyboard shortcuts to save time."
+        },
+        {
+          "id": "node_931",
+          "label": "Personal projects",
+          "description": "Independent data science work that demonstrates a student's ability to solve real-world problems and apply skills outside of the classroom."
+        },
+        {
+          "id": "node_932",
+          "label": "GPA",
+          "description": "A metric of academic performance that the lecture argues is less important than practical experience and unique projects when applying for jobs or labs."
+        },
+        {
+          "id": "node_934",
+          "label": "Cold emailing",
+          "description": "The practice of contacting professors or researchers via email, which is most effective when the sender offers value or demonstrates genuine interest first."
+        },
+        {
+          "id": "node_935",
+          "label": "Networking",
+          "description": "The process of building professional relationships by acting with generosity and attention toward others before expecting anything in return."
+        },
+        {
+          "id": "node_938",
+          "label": "Tutoring",
+          "description": "A role where students help others learn, which can demonstrate investment in teaching and serve as a way to stand out to professors or employers."
+        },
+        {
+          "id": "node_939",
+          "label": "Research Assessment 2",
+          "description": "An assessment happening during the lab section for students seeking extra credit."
+        },
+        {
+          "id": "node_940",
+          "label": "Final exam",
+          "description": "The concluding assessment for the course, scheduled for the morning after the review lecture."
+        },
+        {
+          "id": "node_969",
+          "label": "SETs",
+          "description": "Student Evaluation of Teaching surveys that are due at the end of the quarter."
+        },
+        {
+          "id": "node_970",
+          "label": "End-of-Quarter Survey",
+          "description": "A survey for students to provide feedback on the course at the end of the quarter."
+        },
+        {
+          "id": "node_971",
+          "label": "Research Post-Survey",
+          "description": "A survey related to research participation that is due at the end of the quarter."
+        }
+      ]
+    }
+  ]
+}

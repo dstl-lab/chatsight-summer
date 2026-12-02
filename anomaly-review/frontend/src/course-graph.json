@@ -1,0 +1,437 @@
+{
+  "repository": "dstl-lab/CourseGraph_Pilot",
+  "revision": "53bff544d518c6c2838e0d7683db87dd97028c4d",
+  "totalNodes": 974,
+  "totalEdges": 2504,
+  "nodes": [
+    {
+      "id": "node_178",
+      "label": "DataFrames",
+      "type": "concept",
+      "description": "The name for tables in babypandas and pandas, which are composed of rows and columns where each column can be treated as an array.",
+      "source_locations": [
+        {
+          "section": "Lecture 4 –  DataFrames ¶",
+          "anchor": "Lecture-4-%E2%80%93--DataFrames",
+          "page": null,
+          "filename": "lec04.html",
+          "context_type": null,
+          "char_position": 325,
+          "course_name": "DSC 10"
+        }
+      ],
+      "time_ids": [
+        4
+      ],
+      "time_id": 4,
+      "course": "DSC 10",
+      "sourcePath": "backend/graphs/courses_master_graph.json"
+    },
+    {
+      "id": "node_185",
+      "label": "index",
+      "type": "definition",
+      "description": "The row labels of a DataFrame; the lecture explains that the index is not a Series and must be converted to a column using '.reset_index()' to use '.apply'.",
+      "source_locations": [
+        {
+          "section": "About the data 🗽 ¶",
+          "anchor": "About-the-data-%F0%9F%97%BD",
+          "page": null,
+          "filename": "lec04.html",
+          "context_type": null,
+          "char_position": 4165,
+          "course_name": "DSC 10"
+        },
+        {
+          "section": "Working with the index ¶",
+          "anchor": "Working-with-the-index",
+          "page": null,
+          "filename": "lec05.html",
+          "context_type": "Code",
+          "char_position": 4485,
+          "course_name": "DSC 10"
+        },
+        {
+          "section": "The data: US states  🗽 ¶",
+          "anchor": "The-data:-US-states--%F0%9F%97%BD",
+          "page": null,
+          "filename": "lec06.html",
+          "context_type": "Example",
+          "char_position": 1499,
+          "course_name": "DSC 10"
+        },
+        {
+          "section": "Aside: Resetting the index ¶",
+          "anchor": "Aside:-Resetting-the-index",
+          "page": null,
+          "filename": "lec08.html",
+          "context_type": null,
+          "char_position": 8686,
+          "course_name": "DSC 10"
+        }
+      ],
+      "time_ids": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "time_id": 4,
+      "course": "DSC 10",
+      "sourcePath": "backend/graphs/courses_master_graph.json"
+    },
+    {
+      "id": "node_201",
+      "label": ".iloc[]",
+      "type": "code_syntax",
+      "description": "An indexing method used to retrieve specific elements or rows from a Series or DataFrame based on their integer position.",
+      "source_locations": [
+        {
+          "section": "Summary: Accessing elements of a DataFrame ¶",
+          "anchor": "Summary:-Accessing-elements-of-a-DataFrame",
+          "page": null,
+          "filename": "lec04.html",
+          "context_type": null,
+          "char_position": 11397,
+          "course_name": "DSC 10"
+        },
+        {
+          "section": "Accessing using the row label ¶",
+          "anchor": "Accessing-using-the-row-label",
+          "page": null,
+          "filename": "lec04.html",
+          "context_type": null,
+          "char_position": 10976,
+          "course_name": "DSC 10"
+        },
+        {
+          "section": "Using .take to select rows by position ¶",
+          "anchor": "Using-.take-to-select-rows-by-position",
+          "page": null,
+          "filename": "lec05.html",
+          "context_type": null,
+          "char_position": 7397,
+          "course_name": "DSC 10"
+        },
+        {
+          "section": null,
+          "anchor": null,
+          "page": null,
+          "filename": "lec08.html",
+          "context_type": null,
+          "char_position": null,
+          "course_name": "DSC 10"
+        }
+      ],
+      "time_ids": [
+        4,
+        5,
+        8
+      ],
+      "time_id": 4,
+      "course": "DSC 10",
+      "sourcePath": "backend/graphs/courses_master_graph.json"
+    },
+    {
+      "id": "node_214",
+      "label": "Querying",
+      "type": "concept",
+      "description": "The process of filtering a DataFrame to select specific rows, which can be used to focus a visualization on a particular subset of data.",
+      "source_locations": [
+        {
+          "section": "Lecture 5 –  Querying and Grouping ¶",
+          "anchor": "Lecture-5-%E2%80%93--Querying-and-Grouping",
+          "page": null,
+          "filename": "lec05.html",
+          "context_type": null,
+          "char_position": 106,
+          "course_name": "DSC 10"
+        },
+        {
+          "section": null,
+          "anchor": null,
+          "page": null,
+          "filename": "lec06.html",
+          "context_type": null,
+          "char_position": null,
+          "course_name": "DSC 10"
+        }
+      ],
+      "time_ids": [
+        5,
+        6
+      ],
+      "time_id": 5,
+      "course": "DSC 10",
+      "sourcePath": "backend/graphs/courses_master_graph.json"
+    },
+    {
+      "id": "node_215",
+      "label": "Grouping",
+      "type": "concept",
+      "description": "Grouping uses the .groupby method to collect rows with identical values in a column and combine them using an aggregation method like .sum() or .mean().",
+      "source_locations": [
+        {
+          "section": "Lecture 5 –  Querying and Grouping ¶",
+          "anchor": "Lecture-5-%E2%80%93--Querying-and-Grouping",
+          "page": null,
+          "filename": "lec05.html",
+          "context_type": null,
+          "char_position": 119,
+          "course_name": "DSC 10"
+        },
+        {
+          "section": "Agenda ¶",
+          "anchor": "Agenda",
+          "page": null,
+          "filename": "lec06.html",
+          "context_type": null,
+          "char_position": 192,
+          "course_name": "DSC 10"
+        }
+      ],
+      "time_ids": [
+        5,
+        6
+      ],
+      "time_id": 5,
+      "course": "DSC 10",
+      "sourcePath": "backend/graphs/courses_master_graph.json"
+    },
+    {
+      "id": "node_216",
+      "label": "Booleans",
+      "type": "concept",
+      "description": "A data type in Python representing one of two possible values, True or False, often used for logic and comparisons.",
+      "source_locations": [
+        {
+          "section": "Aside: Booleans ¶",
+          "anchor": "Aside:-Booleans",
+          "page": null,
+          "filename": "lec05.html",
+          "context_type": null,
+          "char_position": 1517,
+          "course_name": "DSC 10"
+        },
+        {
+          "section": "Agenda ¶",
+          "anchor": "Agenda",
+          "page": null,
+          "filename": "lec10.html",
+          "context_type": null,
+          "char_position": 176,
+          "course_name": "DSC 10"
+        }
+      ],
+      "time_ids": [
+        5,
+        10
+      ],
+      "time_id": 5,
+      "course": "DSC 10",
+      "sourcePath": "backend/graphs/courses_master_graph.json"
+    },
+    {
+      "id": "node_227",
+      "label": "Filtering",
+      "type": "definition",
+      "description": "The process of using queries to extract only the rows from a DataFrame that satisfy specific conditions.",
+      "source_locations": [
+        {
+          "section": null,
+          "anchor": null,
+          "page": null,
+          "filename": "lec05.html",
+          "context_type": null,
+          "char_position": null,
+          "course_name": "DSC 10"
+        }
+      ],
+      "time_ids": [
+        5
+      ],
+      "time_id": 5,
+      "course": "DSC 10",
+      "sourcePath": "backend/graphs/courses_master_graph.json"
+    },
+    {
+      "id": "node_233",
+      "label": "Multiple conditions",
+      "type": "concept",
+      "description": "The process of filtering a DataFrame using multiple criteria combined with logical operators like & and |.",
+      "source_locations": [
+        {
+          "section": "Agenda ¶",
+          "anchor": "Agenda",
+          "page": null,
+          "filename": "lec05.html",
+          "context_type": null,
+          "char_position": 185,
+          "course_name": "DSC 10"
+        }
+      ],
+      "time_ids": [
+        5
+      ],
+      "time_id": 5,
+      "course": "DSC 10",
+      "sourcePath": "backend/graphs/courses_master_graph.json"
+    },
+    {
+      "id": "node_244",
+      "label": "Aggregation",
+      "type": "definition",
+      "description": "Aggregation is the process of collecting all rows with the same value in a specified column into a single row and combining their values using a method like .sum() or .mean().",
+      "source_locations": [
+        {
+          "section": "Using .groupby in general ¶",
+          "anchor": "Using-.groupby-in-general",
+          "page": null,
+          "filename": "lec05.html",
+          "context_type": "Example",
+          "char_position": 12480,
+          "course_name": "DSC 10"
+        }
+      ],
+      "time_ids": [
+        5
+      ],
+      "time_id": 5,
+      "course": "DSC 10",
+      "sourcePath": "backend/graphs/courses_master_graph.json"
+    },
+    {
+      "id": "node_405",
+      "label": "Grouping on multiple columns",
+      "type": "concept",
+      "description": "A technique where a list of column names is passed to .groupby to create subgroups based on multiple criteria.",
+      "source_locations": [
+        {
+          "section": "Lecture 9 – Grouping on Multiple Columns, Merging ¶",
+          "anchor": "Lecture-9-%E2%80%93-Grouping-on-Multiple-Columns,-Merging",
+          "page": null,
+          "filename": "lec09.html",
+          "context_type": null,
+          "char_position": 131,
+          "course_name": "DSC 10"
+        }
+      ],
+      "time_ids": [
+        9
+      ],
+      "time_id": 9,
+      "course": "DSC 10",
+      "sourcePath": "backend/graphs/courses_master_graph.json"
+    },
+    {
+      "label": "Simpson's Paradox",
+      "type": "concept",
+      "description": "A phenomenon where a trend appears in several different groups of data but disappears or reverses when these groups are combined.",
+      "id": "d80_2",
+      "course": "DSC 80",
+      "sourcePath": "notes/graph_review/dsc80lect4_decomposed_v8.json",
+      "source_locations": []
+    },
+    {
+      "label": "Transformation",
+      "type": "concept",
+      "description": "A group-level operation that performs calculations on every value within a group, returning a Series or DataFrame of the same size as the input rather than aggregating it.",
+      "id": "d80_3",
+      "course": "DSC 80",
+      "sourcePath": "notes/graph_review/dsc80lect4_decomposed_v8.json",
+      "source_locations": []
+    },
+    {
+      "label": "Filtration",
+      "type": "concept",
+      "description": "A process used to keep only the groups in a dataset that satisfy a specific Boolean condition.",
+      "id": "d80_4",
+      "course": "DSC 80",
+      "sourcePath": "notes/graph_review/dsc80lect4_decomposed_v8.json",
+      "source_locations": []
+    },
+    {
+      "label": "Split-apply-combine",
+      "type": "concept",
+      "description": "A common data analysis pattern where data is split into groups, a function is applied to each group (such as aggregation, transformation, or filtration), and the results are combined.",
+      "id": "d80_5",
+      "course": "DSC 80",
+      "sourcePath": "notes/graph_review/dsc80lect4_decomposed_v8.json",
+      "source_locations": []
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_333",
+      "source": "node_178",
+      "target": "node_185",
+      "label": "characterized_by",
+      "category": "semantic",
+      "origin": "extracted"
+    },
+    {
+      "id": "edge_462",
+      "source": "node_214",
+      "target": "node_227",
+      "label": "also_known_as",
+      "category": "semantic",
+      "origin": "extracted"
+    },
+    {
+      "id": "edge_463",
+      "source": "node_214",
+      "target": "node_216",
+      "label": "prerequisite_of",
+      "category": "dependency",
+      "origin": "extracted"
+    },
+    {
+      "id": "edge_522",
+      "source": "node_216",
+      "target": "node_214",
+      "label": "prerequisite_of",
+      "category": "dependency",
+      "origin": "extracted"
+    },
+    {
+      "id": "edge_525",
+      "source": "node_214",
+      "target": "node_227",
+      "label": "prerequisite_of",
+      "category": "dependency",
+      "origin": "extracted"
+    },
+    {
+      "id": "bridge-node_215",
+      "source": "node_215",
+      "target": "d80_5",
+      "label": "suggested learning connection",
+      "category": "semantic",
+      "origin": "proposed"
+    },
+    {
+      "id": "bridge-node_227",
+      "source": "node_227",
+      "target": "d80_4",
+      "label": "suggested learning connection",
+      "category": "semantic",
+      "origin": "proposed"
+    },
+    {
+      "id": "bridge-node_244",
+      "source": "node_244",
+      "target": "d80_2",
+      "label": "suggested learning connection",
+      "category": "semantic",
+      "origin": "proposed"
+    },
+    {
+      "id": "bridge-node_405",
+      "source": "node_405",
+      "target": "d80_3",
+      "label": "suggested learning connection",
+      "category": "semantic",
+      "origin": "proposed"
+    }
+  ]
+}
